@@ -13,7 +13,9 @@ Rezervacijos būsenos galimos yra šios:
 •	pasibaigus – sektoriaus rezervacija buvo patvirtinta ir naudojama, tačiau pasibaigė rezervacijos laikas.
 Vadybininkas gali rezervacijas patvirtinti arba paneigti, peržiūrėti krovimo laikų užimtumus, juos atfiltruoti. Šis priklauso vienam sandeliui. Gali patikrinti sandelio užimtumą ir kitus informacinius aspektus savo darbo vietoje.
 Administratorius gali priskirti skirtingas roles sistemos vartotojams. Taip pat, šis administruoja vadybininkus, priskiriant juos prie sandėlio. Sandėlio bei sektoriaus pridėjimas, pašalinimas ir informacijos atnaujinimas atitenka administratoriaus pareigoms. 
-Funkciniai reikalavimai
+
+# Funkciniai reikalavimai
+
 Rolių aprašymai parašyti pagal paveldimumą. Sveičas -> Klientas -> Vadybininkas -> Administratorius
 
 •	Svečio funkciniai reikalavimai
@@ -41,5 +43,3 @@ Rolių aprašymai parašyti pagal paveldimumą. Sveičas -> Klientas -> Vadybini
 	Sandelių CRUD operacijos
 	Sektorių CRUD operacijos
 
-
-# Funkciniai reikalavimai
