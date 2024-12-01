@@ -1,0 +1,1 @@
+### https://app.swaggerhub.com/apis/KORNELIJUSJUSKA/kornelijus-juska/1.0.0
