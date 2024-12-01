@@ -1,0 +1,1 @@
+Pavyko atlikti visus laboratorinius, išmokti naujų dalykų, bei viso semestro darbas gali būti panaudotas bakalaurui ateityje ar pakeitus tematiką arba prapletus esamą.
