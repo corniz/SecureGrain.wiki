@@ -14,8 +14,8 @@
 ![](https://imgur.com/L0efnf1.png)
 ![](https://imgur.com/5pTIZ04.png)
 ### Storage creation page
+![](https://imgur.com/f0KZRTi.png)
 ![](https://imgur.com/HbCPH1Q.png)
-![](https://imgur.com/Q5oXaAM.png)
 ### Sector page
 ![](https://imgur.com/cqpcKxM.png)
 ![](https://imgur.com/aRpPddP.png)
@@ -23,11 +23,11 @@
 ![](https://imgur.com/jWmwpLS.png)
 ![](https://imgur.com/5bDuzgl.png)
 ### User page
-![](https://imgur.com/fjXkNWY.png)
+![](https://imgur.com/DCwQcmx.png)
 ![](https://imgur.com/HBkTSLt.png)
 ### User info page
-![](https://imgur.com/L0efnf1.png)
-![](https://imgur.com/5pTIZ04.png)
+![](https://imgur.com/LzpIggj.png)
+![](https://imgur.com/g6NlAXe.png)
 ### Warehouse page
 ![](https://imgur.com/AqmAKuT.png)
 ![](https://imgur.com/d0tDHWJ.png)
@@ -36,9 +36,9 @@
 ![](https://imgur.com/BfQ91qX.png)
 ### Reservation Creation page
 ![](https://imgur.com/Aqc57AZ.png)
-![](https://imgur.com/f0KZRTi.png)
+![](https://imgur.com/I4Q7oQh.png)
 ### Register page
 ![](https://imgur.com/z4ig1ZU.png)
-![](https://imgur.com/g6NlAXe.png)
+![](https://imgur.com/zVOqzZO.png)
 
 
