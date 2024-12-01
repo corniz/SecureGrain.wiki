@@ -15,16 +15,16 @@
 ![](https://imgur.com/5pTIZ04.png)
 ### User page
 ![](https://imgur.com/fjXkNWY.png)
-![](https://imgur.com/d0tDHWJ.png)
+![](https://imgur.com/HBkTSLt.png)
 ### Warehouse page
 ![](https://imgur.com/AqmAKuT.png)
-![](https://imgur.com/Q5oXaAM.png)
+![](https://imgur.com/d0tDHWJ.png)
 ### Reservation page
 ![](https://imgur.com/o3XmXjK.png)
-![](https://imgur.com/aof2xsu.png)
+![](https://imgur.com/BfQ91qX.png)
 ### Reservation Creation page
 ![](https://imgur.com/ZEUpYre.png)
-![](https://imgur.com/aof2xsu.png)
+![](https://imgur.com/Q5oXaAM.png)
 ### Register page
 ![](https://imgur.com/z4ig1ZU.png)
 ![](https://imgur.com/zVOqzZO.png)
